@@ -28,3 +28,19 @@ Gold (Festtag) · Königsblau (Maria) · Violett (Passion) · Rot (Herz Jesu) ·
 
 ### Starte es, mach das Licht aus und lass das Kreuz aus Licht in dir entstehen.
 ### Es heilt beim Zuschauen.
+
+Christentum:
+
+[Christentum.pdf](https://www.barfuesserschule.de/wp-content/uploads/2020/03/Christentum.pdf)
+
+[JOSEPH RATZINGER - Penguin.de](https://www.penguin.de/content/edition/excerpts/1029789.pdf)
+
+[Das Christentum - Wahrheit und Mythos - Ahmadiyya.de](https://ahmadiyya.de/wp-content/uploads/site_uploads/library/hadhrat_mirza_tahir_ahmad-das_christentum_wahrheit_und_mythos.pdf)
+
+Christliche Symbole:
+
+Kreutz Symbol:
+
+Kreutz Symbol im Christentum:
+
+Das Kreuz Jasu:
