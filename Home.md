@@ -34,7 +34,7 @@ Großes pulsierendes Bodhi-Blatt, aus dem ständig neue Blätter herauswachsen u
 
 N = Farbstimmung (Gold, Jade, Mondblau, Sonnenaufgang) | S = speichern
 
-### Endlos-Mantra
+### [Endlos-Mantra](Endlos-Mantra)
 Liest Mantra.txt (eine Silbe pro Zeile) und lässt das Mantra endlos kreisen und atmen.
 
 N = neues Mantra + neue Farben | S = speichern
