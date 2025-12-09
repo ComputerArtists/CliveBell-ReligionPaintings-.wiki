@@ -7,7 +7,7 @@ Einfach Ordner anlegen → Skripte hineinkopieren → starten und staunen.
 
 ## Inhalt der Sammlung (9 Skripte)
 
-### Mandala-Generator
+### [Mandala-Generator](Mandala-Generator)
 Klassisches 12-fach symmetrisches Meditationsmandala, langsam rotierend und atmend.
 Islamisches Sternmuster
 Lebendiges, zufällig überlappendes Stern-Ornament (8-, 10-, 12-, 16-zackig) mit sanftem Atmen.
