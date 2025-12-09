@@ -14,7 +14,7 @@ Lebendiges, zufällig überlappendes Stern-Ornament (8-, 10-, 12-, 16-zackig) mi
 
 Taste N = neue zufällige Variante | S = speichern
 
-### Kreuz-Partikel-System
+### [Kreuz-Partikel-System](Kreuz-Partikel-System)
 4200 leuchtende Partikel formen ein lateinisches Kreuz.
 
 N = liturgische Farben wechseln (Gold, Blau, Violett, Rot, Grün, Weißgold) | S = speichern
