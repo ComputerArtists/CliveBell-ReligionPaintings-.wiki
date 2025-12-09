@@ -39,8 +39,30 @@ Christentum:
 
 Christliche Symbole:
 
+[Christliche Symbole - Ernst Klett Verlag](https://www2.klett.de/sixcms/media.php/229/AB_695310_9y28zf_christliche_symbole.pdf)
+
+[- Christliche Symbolik – - Diedrichs](https://diedrichs.de/wp-content/uploads/2019/01/Anker-Fisch-Kreuz-V2.pdf)
+
+[Christliche Symbolik](https://dn790006.ca.archive.org/0/items/christlichesymbo01menz/christlichesymbo01menz.pdf)
+
 Kreutz Symbol:
+
+[ANHANG Religiöse Symbole & Kreuzsymbolik - Marterl.at](https://www.marterl.at/fileadmin/user_upload/Leitfaden/07_Religi_se_Symbole_und_Kreuzsymbolik_.pdf)
+
+[KREUZFORMEN](http://archiv.gym-hartberg.ac.at/schule/images/stories/Religion/themen_matura/09_Kreuz.pdf)
 
 Kreutz Symbol im Christentum:
 
+[Das Kreuz als christliches Symbol](https://s808b366896148e22.jimcontent.com/download/version/1587474390/module/8142434263/name/Buch_Das%20Kreuz%20als%20christliches%20Symbol_%20A5.pdf)
+
+[Das Kreuz Das Kreuz - Symbol ohnmächtigen Leidens und des ...](https://www.ev-akademie-boll.de/fileadmin/res/otg/641505-Kriechbaum.pdf)
+
+[Das Kreuz Das Kreuz - Symbol ohnmächtigen Leidens und des ...](https://www.ev-akademie-boll.de/fileadmin/res/otg/641505-Kriechbaum.pdf)
+
 Das Kreuz Jasu:
+
+[Das Kreuz des Jesu Christi | LVHS Niederalteich](https://www.lvhs-niederalteich.de/wp-content/uploads/2019/04/Das-Kreuz-des-Jesu-Christi.pdf)
+
+[Die Botschaft vom Kreuz Jesu Christi](https://www.selk.de/download/Erstinfo_Botschaft-vom-Kreuz.pdf)
+
+[Das Kreuz - Zeichen des Heils](https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/121549/Knop_088.pdf?sequence=1)
