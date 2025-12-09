@@ -29,7 +29,7 @@ Liest Worter.txt (eine Zeile = ein Wort) und lässt die Worte in Herz/Kreis/Spir
 
 N = Form wechseln | R = Wörter neu laden | S = speichern
 
-### Bodhi-Blatt
+### [Bodhi-Blatt](Bodhi-Blatt)
 Großes pulsierendes Bodhi-Blatt, aus dem ständig neue Blätter herauswachsen und davonfliegen.
 
 N = Farbstimmung (Gold, Jade, Mondblau, Sonnenaufgang) | S = speichern
