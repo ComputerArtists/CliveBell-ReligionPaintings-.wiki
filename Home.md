@@ -39,7 +39,7 @@ Liest Mantra.txt (eine Silbe pro Zeile) und lässt das Mantra endlos kreisen und
 
 N = neues Mantra + neue Farben | S = speichern
 
-### Mandala der 1000 Buddhas
+### [Mandala der 1000 Buddhas](MandalaDer1000Buddhas)
 1008 kleine Buddha-Silhouetten erscheinen langsam in goldener Phyllotaxis-Spirale.
 
 N = Farbvariante (Gold, Jade, Amethyst, Regenbogen) | S = speichern
