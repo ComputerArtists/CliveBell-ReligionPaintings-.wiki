@@ -44,6 +44,15 @@ N = neues Mantra + neue Farben | S = speichern
 
 N = Farbvariante (Gold, Jade, Amethyst, Regenbogen) | S = speichern
 
+### Islamisches Sternmuster
+Lebendiges, atmendes Girih-ähnliches Stern-Ornament aus mehreren verschachtelten, langsam rotierenden und pulsierenden Sternen (8-, 10-, 12-, 16- oder 20-zackig).
+
+Bei jedem Start (oder Taste N) entsteht eine neue, immer harmonische zufällige Komposition in klassischen Gold-, Türkis- und Indigotönen – wie ein Stück aus der Alhambra oder der Scheich-Lotfollah-Moschee, das sich selbst weiterwebt.
+
+N = neue Variante | S = speichern
+
+Ideal als meditative Endlosschleife oder als Hintergrund für Sufi-Zikr und Stille.
+
 ## Bedienung (gleich bei allen Skripten)
 
 N oder n → neue Variante / neue Farben / neue Form
