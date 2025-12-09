@@ -19,7 +19,7 @@ Taste N = neue zufällige Variante | S = speichern
 
 N = liturgische Farben wechseln (Gold, Blau, Violett, Rot, Grün, Weißgold) | S = speichern
 
-### Dharmachakra – Rad des Dharma
+### [Dharmachakra – Rad des Dharma](Dharmachakra–RadDesDharma)
 Buddhistisches 8-Speichen-Rad in 5 Stil-Varianten (Gold, Tibetisch, Zen, Lotus, Kosmisch).
 
 N = Variante wechseln | S = speichern
