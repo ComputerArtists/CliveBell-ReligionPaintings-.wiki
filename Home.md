@@ -24,7 +24,7 @@ Buddhistisches 8-Speichen-Rad in 5 Stil-Varianten (Gold, Tibetisch, Zen, Lotus, 
 
 N = Variante wechseln | S = speichern
 
-### Gebetsworte als Typografie-Wolke
+### [Gebetsworte als Typografie-Wolke](GebetsworteAlsTypografie-Wolke)
 Liest Worter.txt (eine Zeile = ein Wort) und lässt die Worte in Herz/Kreis/Spirale fliegen.
 
 N = Form wechseln | R = Wörter neu laden | S = speichern
