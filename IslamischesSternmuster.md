@@ -27,3 +27,15 @@ Maus links/rechts → Rotation schneller oder langsamer
  „Wo immer du dich auch wendest – dort ist das Angesicht Gottes.“
 
 ### Subḥāna llāh · mā shāʾa llāh · Allāhu akbar
+
+Islamm:
+
+Der Stern im Islamm:
+
+Freitagsgebet:
+
+Subhana llah:
+
+mā shāʾa llāh:
+
+Allāhu akbar:
