@@ -28,14 +28,46 @@ Maus links/rechts → Rotation schneller oder langsamer
 
 ### Subḥāna llāh · mā shāʾa llāh · Allāhu akbar
 
-Islamm:
+Islam:
 
-Der Stern im Islamm:
+[Die Philosophie der Lehren des Islam - Ahmadiyya.de](https://ahmadiyya.de/wp-content/uploads/site_uploads/library/hadhrat_mirza_ghulam_ahmad-die_philosophie_der_lehren_des_islam.pdf)
+
+[Islamische Kultur und Geschichte](https://www.slpb.de/fileadmin/media/Publikationen/Ebooks/Ortag_-_Islamische_Kultur_und_Geschichte_2016_E-Book.pdf)
+
+[Der edle Qur'an - Al-Nour Moschee](https://www.al-nour.de/docs/Der_edle_Quran.pdf)
+
+Der Stern im Islam:
+
+[Der Islam – Gegenstände und Symbole Muslimische Feste - Scolix](https://www.scolix.de/media/ntx/aol/sample/10323_Musterseite.pdf?srsltid=AfmBOopQjgPJNaqmI5fYknfd31j38zM1wbeBOdPhqQb4I06K-KTAOFLq)
+
+[Regen, Mond und Sterne - Ahmadiyya.de](https://ahmadiyya.de/wp-content/uploads/site_uploads/library/hadayatullah_huebsch-regen_mond_und_sterne.pdf)
+
+[Bibel, Koran und Wissenschaft - IslamHouse.com](https://d1.islamhouse.com/data/de/ih_books/single/de_Bibel_Koran_und_Wissenschaft.pdf)
 
 Freitagsgebet:
 
+[Freitagsgebet](https://v-assets.cdnsw.com/fs/Root/d4hu4-Freitagsgebet_Moschee.pdf)
+
+[Freitagspredigt - Ditib](https://www.ditib.de/media/Image/hutbe/hutbe_21062018_de.pdf)
+
+[Das Freitagsgebet Und Die Manieren](https://dinhizmetleri.diyanet.gov.tr/Documents/Das%20Freitagsgebet%20Und%20Die%20Manieren.pdf)
+
 Subhana llah:
 
-mā shāʾa llāh:
+[SubhanallahAllah), >Alhamdulillah< (Alles](https://www.sunnah.global/hadeeth/de/pdf/5475)
+
+[Das Gedenken Allahs - Zikr-i-Illahi - Ahmadiyya.de](https://ahmadiyya.de/wp-content/uploads/site_uploads/library/hadhrat_mirza_bashir_ud-din_mahmud_ahmad-das_gedenken_allahs.pdf)
+
+[Berge Von Hasanat\374 - The Islamic Bulletin](https://islamicbulletin.org/de/ebooks/gebet/berge_von_hasanat.pdf)
+
+[Mā schāʾa ʾllāh - Wikipedia](https://de.wikipedia.org/wiki/M%C4%81_sch%C4%81%CA%BEa_%CA%BEll%C4%81h)
+
+[Maschaallah](https://www.eslam.de/begriffe/m/maschaallah.htm)
 
 Allāhu akbar:
+
+[Allahu akbar! Auf zum Gebet, ihr Gläubigen! Gott ist groß](https://www.xn--katholische-pfarrei-mari-geburt-ewc.de/fileadmin/user_upload/10._Der_Islam_I.pdf)
+
+[Das islamische Gebet](https://d1.islamhouse.com/data/de/ih_articles/single/de_Das_Gebet.pdf)
+
+[Beschreibung des gebets des propheten](https://d1.islamhouse.com/data/de/ih_poster/single/de_Beschreibung_des_gebets_des_propheten.pdf)
